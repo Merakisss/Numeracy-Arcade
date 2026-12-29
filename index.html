@@ -583,7 +583,7 @@ button.coin.ready{animation:blink 1s steps(2) infinite}
 const $=id=>document.getElementById(id);
 const TOTAL=10,NEED=5,BOSS_COST=5;
 // Paste your Google Apps Script web app URL between the quotes (see setup steps)
-const SHEET_URL="";
+const SHEET_URL="https://script.google.com/macros/s/AKfycbxsq-ztqA--rkqALm39syAtx8dzy9FJKcV7GDRiIeDyKt4JzeccXw8GhJIUtRl3ldau/exec";
 function profilePayload(p){
   return {name:profile.name,code:profile.code,dollars:p.dollars||0,diamonds:p.diamonds||0,bossBattles:(p.bossBattles||0)+(p.bossCredit||0),
     cosmetics:Object.keys(p.avOwned||{}).filter(k=>p.avOwned[k]),worn:p.avEquip||{}};
